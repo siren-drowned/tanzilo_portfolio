@@ -295,3 +295,33 @@ header {
     display: block;
 }
 
+
+/* Mobile navigation */
+@media (max-width: 768px) {
+
+    .top-bar {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .nav-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+    }
+
+    .dropbtn {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .dropdown-content {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
