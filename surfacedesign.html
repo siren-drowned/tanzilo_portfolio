@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Luca Tanzilo</title>    
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="surfacedesign.css">
+
+
+</head>
+<body>
+
+    
+    <section class="default-section">
+
+        <div class="top-bar">
+        <header>
+            <h1><a href="index.html" class="header-link">Luca Tanzilo</a></h1>
+        </header>
+
+            <div class="nav-container">
+
+                
+
+            <div class="dropdown">
+                <a href="index.html" class="dropbtn">ILLUSTRATIONS</a>
+            </div>
+
+            <div class="dropdown">
+                <a href="surfacedesign.html" class="dropbtn">SURFACE DESIGN</a>
+            </div>
+
+            <div class="dropdown">
+                <a href="3Ddesign.html" class="dropbtn">3D DESIGN</a>
+            </div>
+
+            <div class="dropdown">
+                <a href="about.html" class="dropbtn">ABOUT</a>
+            </div>
+
+            <div class="dropdown">
+                <a href="contact.html" class="dropbtn">CONTACT</a>
+            </div>
+
+         
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <main>
+    
+
+<div class="pattern-buttons">
+    <button onclick="changePattern('img_pattern/pattern_01.jpeg')"
+            style="background-image: url('img_pattern/pattern_01.jpeg');">
+    </button>
+
+    <button onclick="changePattern('img_pattern/pattern_02.jpeg')"
+            style="background-image: url('img_pattern/pattern_02.jpeg');">
+    </button>
+
+    <button onclick="changePattern('img_pattern/pattern_03.jpeg')"
+            style="background-image: url('img_pattern/pattern_03.jpeg');">
+    </button>
+</div>  
+
+
+
+
+<script>
+
+  function changePattern(image) {
+    document.body.style.backgroundImage = `url('${image}')`;
+    document.body.style.backgroundRepeat = "repeat";
+    document.body.style.backgroundSize = "350px";
+}
+
+
+const patterns = [
+    "img_pattern/pattern_01.jpeg",
+    "img_pattern/pattern_02.jpeg",
+    "img_pattern/pattern_03.jpeg"
+];
+
+let currentPattern = 0;
+
+function updateBackground() {
+    document.body.style.backgroundImage =
+        `url('${patterns[currentPattern]}')`;
+}
+
+function nextPattern() {
+    currentPattern = (currentPattern + 1) % patterns.length;
+    updateBackground();
+}
+
+function previousPattern() {
+    currentPattern =
+        (currentPattern - 1 + patterns.length) % patterns.length;
+    updateBackground();
+}
+
+
+
+</script>
+
+        
+
+    </main>
+
+</body>
+</html>
+
+
+
+
