@@ -150,6 +150,17 @@
         <script src="script.js"></script>
 
     </main>
+<script>
+document.querySelectorAll("img").forEach(img => {
+    img.addEventListener("contextmenu", event => {
+        event.preventDefault();
+    });
+
+    img.addEventListener("dragstart", event => {
+        event.preventDefault();
+    });
+});
+</script>
 
 </body>
 </html>
