@@ -147,3 +147,36 @@
 #next {
     right: clamp(20px, 5vw, 80px);
 }
+
+/* Footer */
+
+.footer {
+    background-color: #111;
+    color: #aaa;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-socials a {
+    color: #6ecfff;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.footer-socials a:hover {
+    color: #fff;
+}
